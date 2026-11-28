@@ -1,6 +1,6 @@
 {
-  "total_generated": 217,
-  "last_reciter_idx": 7,
+  "total_generated": 218,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -175,7 +175,8 @@
     "nature_308.jpg",
     "nature_384.jpg",
     "nature_053.jpg",
-    "nature_192.jpg"
+    "nature_192.jpg",
+    "nature_387.jpg"
   ],
   "history": [
     {
@@ -2347,6 +2348,16 @@
       "duration": 47.0,
       "video_id": null,
       "date": "2026-11-28 19:07:58"
+    },
+    {
+      "surah": 107,
+      "surah_name": "الماعون",
+      "start_ayah": 1,
+      "end_ayah": 7,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 33.7,
+      "video_id": null,
+      "date": "2026-11-28 22:53:43"
     }
   ],
   "last_generated": null
