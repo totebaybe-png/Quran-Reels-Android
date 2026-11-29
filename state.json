@@ -1,6 +1,6 @@
 {
-  "total_generated": 218,
-  "last_reciter_idx": 8,
+  "total_generated": 219,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -176,7 +176,8 @@
     "nature_384.jpg",
     "nature_053.jpg",
     "nature_192.jpg",
-    "nature_387.jpg"
+    "nature_387.jpg",
+    "nature_331.jpg"
   ],
   "history": [
     {
@@ -2358,6 +2359,16 @@
       "duration": 33.7,
       "video_id": null,
       "date": "2026-11-28 22:53:43"
+    },
+    {
+      "surah": 66,
+      "surah_name": "التحريم",
+      "start_ayah": 7,
+      "end_ayah": 8,
+      "reciter": "سعد الغامدي",
+      "duration": 66.6,
+      "video_id": null,
+      "date": "2026-11-29 07:48:07"
     }
   ],
   "last_generated": null
