@@ -1,6 +1,6 @@
 {
-  "total_generated": 221,
-  "last_reciter_idx": 11,
+  "total_generated": 222,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -179,7 +179,8 @@
     "nature_387.jpg",
     "nature_331.jpg",
     "nature_077.jpg",
-    "nature_594.jpg"
+    "nature_594.jpg",
+    "nature_284.jpg"
   ],
   "history": [
     {
@@ -2391,6 +2392,16 @@
       "duration": 54.5,
       "video_id": null,
       "date": "2026-11-29 19:33:29"
+    },
+    {
+      "surah": 30,
+      "surah_name": "الروم",
+      "start_ayah": 5,
+      "end_ayah": 8,
+      "reciter": "أحمد العجمي",
+      "duration": 63.3,
+      "video_id": null,
+      "date": "2026-11-29 23:21:33"
     }
   ],
   "last_generated": null
