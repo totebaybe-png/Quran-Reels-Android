@@ -1,6 +1,6 @@
 {
-  "total_generated": 223,
-  "last_reciter_idx": 13,
+  "total_generated": 224,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -181,7 +181,8 @@
     "nature_077.jpg",
     "nature_594.jpg",
     "nature_284.jpg",
-    "nature_319.jpg"
+    "nature_319.jpg",
+    "nature_043.jpg"
   ],
   "history": [
     {
@@ -2413,6 +2414,16 @@
       "duration": 33.8,
       "video_id": null,
       "date": "2026-11-30 08:46:20"
+    },
+    {
+      "surah": 110,
+      "surah_name": "النصر",
+      "start_ayah": 2,
+      "end_ayah": 3,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 24.1,
+      "video_id": null,
+      "date": "2026-11-30 17:25:17"
     }
   ],
   "last_generated": null
