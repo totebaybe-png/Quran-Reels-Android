@@ -1,6 +1,6 @@
 {
-  "total_generated": 225,
-  "last_reciter_idx": 1,
+  "total_generated": 226,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -183,7 +183,8 @@
     "nature_284.jpg",
     "nature_319.jpg",
     "nature_043.jpg",
-    "nature_015.jpg"
+    "nature_015.jpg",
+    "nature_218.jpg"
   ],
   "history": [
     {
@@ -2435,6 +2436,16 @@
       "duration": 39.1,
       "video_id": null,
       "date": "2026-12-01 00:18:36"
+    },
+    {
+      "surah": 97,
+      "surah_name": "القدر",
+      "start_ayah": 2,
+      "end_ayah": 5,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 42.4,
+      "video_id": null,
+      "date": "2026-12-01 07:50:28"
     }
   ],
   "last_generated": null
