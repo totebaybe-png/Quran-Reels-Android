@@ -1,6 +1,6 @@
 {
-  "total_generated": 224,
-  "last_reciter_idx": 0,
+  "total_generated": 225,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -182,7 +182,8 @@
     "nature_594.jpg",
     "nature_284.jpg",
     "nature_319.jpg",
-    "nature_043.jpg"
+    "nature_043.jpg",
+    "nature_015.jpg"
   ],
   "history": [
     {
@@ -2424,6 +2425,16 @@
       "duration": 24.1,
       "video_id": null,
       "date": "2026-11-30 17:25:17"
+    },
+    {
+      "surah": 94,
+      "surah_name": "الشرح",
+      "start_ayah": 6,
+      "end_ayah": 8,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 39.1,
+      "video_id": null,
+      "date": "2026-12-01 00:18:36"
     }
   ],
   "last_generated": null
