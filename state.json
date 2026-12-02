@@ -1,6 +1,6 @@
 {
-  "total_generated": 230,
-  "last_reciter_idx": 6,
+  "total_generated": 231,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -188,7 +188,8 @@
     "nature_382.jpg",
     "nature_198.jpg",
     "nature_579.jpg",
-    "nature_395.jpg"
+    "nature_395.jpg",
+    "nature_124.jpg"
   ],
   "history": [
     {
@@ -2490,6 +2491,16 @@
       "duration": 59.8,
       "video_id": null,
       "date": "2026-12-02 14:34:53"
+    },
+    {
+      "surah": 91,
+      "surah_name": "الشمس",
+      "start_ayah": 5,
+      "end_ayah": 15,
+      "reciter": "سعود الشريم",
+      "duration": 40.5,
+      "video_id": null,
+      "date": "2026-12-02 21:48:12"
     }
   ],
   "last_generated": null
