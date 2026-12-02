@@ -1,6 +1,6 @@
 {
-  "total_generated": 229,
-  "last_reciter_idx": 5,
+  "total_generated": 230,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -187,7 +187,8 @@
     "nature_218.jpg",
     "nature_382.jpg",
     "nature_198.jpg",
-    "nature_579.jpg"
+    "nature_579.jpg",
+    "nature_395.jpg"
   ],
   "history": [
     {
@@ -2479,6 +2480,16 @@
       "duration": 41.4,
       "video_id": null,
       "date": "2026-12-02 09:21:59"
+    },
+    {
+      "surah": 84,
+      "surah_name": "الانشقاق",
+      "start_ayah": 8,
+      "end_ayah": 21,
+      "reciter": "ماهر المعيقلي",
+      "duration": 59.8,
+      "video_id": null,
+      "date": "2026-12-02 14:34:53"
     }
   ],
   "last_generated": null
