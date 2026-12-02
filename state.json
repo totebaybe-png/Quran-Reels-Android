@@ -1,6 +1,6 @@
 {
-  "total_generated": 228,
-  "last_reciter_idx": 4,
+  "total_generated": 229,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -186,7 +186,8 @@
     "nature_015.jpg",
     "nature_218.jpg",
     "nature_382.jpg",
-    "nature_198.jpg"
+    "nature_198.jpg",
+    "nature_579.jpg"
   ],
   "history": [
     {
@@ -2468,6 +2469,16 @@
       "duration": 52.6,
       "video_id": null,
       "date": "2026-12-02 00:20:38"
+    },
+    {
+      "surah": 114,
+      "surah_name": "الناس",
+      "start_ayah": 2,
+      "end_ayah": 6,
+      "reciter": "مشاري العفاسي",
+      "duration": 41.4,
+      "video_id": null,
+      "date": "2026-12-02 09:21:59"
     }
   ],
   "last_generated": null
