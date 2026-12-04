@@ -1,6 +1,6 @@
 {
-  "total_generated": 236,
-  "last_reciter_idx": 12,
+  "total_generated": 237,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -194,7 +194,8 @@
     "nature_548.jpg",
     "nature_299.jpg",
     "nature_126.jpg",
-    "nature_125.jpg"
+    "nature_125.jpg",
+    "nature_571.jpg"
   ],
   "history": [
     {
@@ -2556,6 +2557,16 @@
       "duration": 60.7,
       "video_id": null,
       "date": "2026-12-04 06:23:36"
+    },
+    {
+      "surah": 53,
+      "surah_name": "النجم",
+      "start_ayah": 56,
+      "end_ayah": 62,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 39.2,
+      "video_id": null,
+      "date": "2026-12-04 19:54:21"
     }
   ],
   "last_generated": null
