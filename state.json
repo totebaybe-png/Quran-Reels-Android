@@ -1,6 +1,6 @@
 {
-  "total_generated": 235,
-  "last_reciter_idx": 11,
+  "total_generated": 236,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -193,7 +193,8 @@
     "nature_320.jpg",
     "nature_548.jpg",
     "nature_299.jpg",
-    "nature_126.jpg"
+    "nature_126.jpg",
+    "nature_125.jpg"
   ],
   "history": [
     {
@@ -2545,6 +2546,16 @@
       "duration": 41.4,
       "video_id": null,
       "date": "2026-12-04 01:17:07"
+    },
+    {
+      "surah": 20,
+      "surah_name": "طه",
+      "start_ayah": 93,
+      "end_ayah": 96,
+      "reciter": "أحمد العجمي",
+      "duration": 60.7,
+      "video_id": null,
+      "date": "2026-12-04 06:23:36"
     }
   ],
   "last_generated": null
