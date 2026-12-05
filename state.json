@@ -1,6 +1,6 @@
 {
-  "total_generated": 240,
-  "last_reciter_idx": 2,
+  "total_generated": 241,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -198,7 +198,8 @@
     "nature_571.jpg",
     "nature_329.jpg",
     "nature_368.jpg",
-    "nature_183.jpg"
+    "nature_183.jpg",
+    "nature_422.jpg"
   ],
   "history": [
     {
@@ -2600,6 +2601,16 @@
       "duration": 58.2,
       "video_id": null,
       "date": "2026-12-05 14:45:43"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 5,
+      "end_ayah": 11,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 61.0,
+      "video_id": null,
+      "date": "2026-12-05 19:31:40"
     }
   ],
   "last_generated": null
