@@ -1,6 +1,6 @@
 {
-  "total_generated": 241,
-  "last_reciter_idx": 3,
+  "total_generated": 242,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -199,7 +199,8 @@
     "nature_329.jpg",
     "nature_368.jpg",
     "nature_183.jpg",
-    "nature_422.jpg"
+    "nature_422.jpg",
+    "nature_431.jpg"
   ],
   "history": [
     {
@@ -2611,6 +2612,16 @@
       "duration": 61.0,
       "video_id": null,
       "date": "2026-12-05 19:31:40"
+    },
+    {
+      "surah": 17,
+      "surah_name": "الإسراء",
+      "start_ayah": 49,
+      "end_ayah": 51,
+      "reciter": "محمود خليل الحصري",
+      "duration": 76.2,
+      "video_id": null,
+      "date": "2026-12-05 23:27:06"
     }
   ],
   "last_generated": null
