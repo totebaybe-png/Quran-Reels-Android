@@ -1,6 +1,6 @@
 {
-  "total_generated": 239,
-  "last_reciter_idx": 1,
+  "total_generated": 240,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -197,7 +197,8 @@
     "nature_125.jpg",
     "nature_571.jpg",
     "nature_329.jpg",
-    "nature_368.jpg"
+    "nature_368.jpg",
+    "nature_183.jpg"
   ],
   "history": [
     {
@@ -2589,6 +2590,16 @@
       "duration": 48.9,
       "video_id": null,
       "date": "2026-12-05 08:05:13"
+    },
+    {
+      "surah": 65,
+      "surah_name": "الطلاق",
+      "start_ayah": 3,
+      "end_ayah": 4,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 58.2,
+      "video_id": null,
+      "date": "2026-12-05 14:45:43"
     }
   ],
   "last_generated": null
