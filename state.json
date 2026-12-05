@@ -1,6 +1,6 @@
 {
-  "total_generated": 238,
-  "last_reciter_idx": 0,
+  "total_generated": 239,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -196,7 +196,8 @@
     "nature_126.jpg",
     "nature_125.jpg",
     "nature_571.jpg",
-    "nature_329.jpg"
+    "nature_329.jpg",
+    "nature_368.jpg"
   ],
   "history": [
     {
@@ -2578,6 +2579,16 @@
       "duration": 56.8,
       "video_id": null,
       "date": "2026-12-05 00:05:50"
+    },
+    {
+      "surah": 46,
+      "surah_name": "الأحقاف",
+      "start_ayah": 18,
+      "end_ayah": 18,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 48.9,
+      "video_id": null,
+      "date": "2026-12-05 08:05:13"
     }
   ],
   "last_generated": null
