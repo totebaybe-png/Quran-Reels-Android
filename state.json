@@ -1,6 +1,6 @@
 {
-  "total_generated": 243,
-  "last_reciter_idx": 5,
+  "total_generated": 244,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -201,7 +201,8 @@
     "nature_183.jpg",
     "nature_422.jpg",
     "nature_431.jpg",
-    "nature_365.jpg"
+    "nature_365.jpg",
+    "nature_219.jpg"
   ],
   "history": [
     {
@@ -2633,6 +2634,16 @@
       "duration": 51.6,
       "video_id": null,
       "date": "2026-12-06 07:53:51"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 13,
+      "end_ayah": 19,
+      "reciter": "ماهر المعيقلي",
+      "duration": 40.2,
+      "video_id": null,
+      "date": "2026-12-06 14:45:01"
     }
   ],
   "last_generated": null
