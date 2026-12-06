@@ -1,6 +1,6 @@
 {
-  "total_generated": 242,
-  "last_reciter_idx": 4,
+  "total_generated": 243,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -200,7 +200,8 @@
     "nature_368.jpg",
     "nature_183.jpg",
     "nature_422.jpg",
-    "nature_431.jpg"
+    "nature_431.jpg",
+    "nature_365.jpg"
   ],
   "history": [
     {
@@ -2622,6 +2623,16 @@
       "duration": 76.2,
       "video_id": null,
       "date": "2026-12-05 23:27:06"
+    },
+    {
+      "surah": 98,
+      "surah_name": "البينة",
+      "start_ayah": 5,
+      "end_ayah": 7,
+      "reciter": "مشاري العفاسي",
+      "duration": 51.6,
+      "video_id": null,
+      "date": "2026-12-06 07:53:51"
     }
   ],
   "last_generated": null
