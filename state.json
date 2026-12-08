@@ -1,6 +1,6 @@
 {
-  "total_generated": 249,
-  "last_reciter_idx": 11,
+  "total_generated": 250,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -207,7 +207,8 @@
     "nature_166.jpg",
     "nature_242.jpg",
     "nature_440.jpg",
-    "nature_277.jpg"
+    "nature_277.jpg",
+    "nature_385.jpg"
   ],
   "history": [
     {
@@ -2699,6 +2700,16 @@
       "duration": 50.5,
       "video_id": null,
       "date": "2026-12-08 00:44:05"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 3,
+      "end_ayah": 16,
+      "reciter": "أحمد العجمي",
+      "duration": 61.3,
+      "video_id": null,
+      "date": "2026-12-08 05:47:44"
     }
   ],
   "last_generated": null
