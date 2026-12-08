@@ -1,6 +1,6 @@
 {
-  "total_generated": 251,
-  "last_reciter_idx": 13,
+  "total_generated": 252,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -209,7 +209,8 @@
     "nature_440.jpg",
     "nature_277.jpg",
     "nature_385.jpg",
-    "nature_091.jpg"
+    "nature_091.jpg",
+    "nature_147.jpg"
   ],
   "history": [
     {
@@ -2721,6 +2722,16 @@
       "duration": 50.8,
       "video_id": null,
       "date": "2026-12-08 11:04:30"
+    },
+    {
+      "surah": 10,
+      "surah_name": "يونس",
+      "start_ayah": 63,
+      "end_ayah": 66,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 62.4,
+      "video_id": null,
+      "date": "2026-12-08 17:13:59"
     }
   ],
   "last_generated": null
