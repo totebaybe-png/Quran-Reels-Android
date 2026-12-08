@@ -1,6 +1,6 @@
 {
-  "total_generated": 248,
-  "last_reciter_idx": 10,
+  "total_generated": 249,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -206,7 +206,8 @@
     "nature_520.jpg",
     "nature_166.jpg",
     "nature_242.jpg",
-    "nature_440.jpg"
+    "nature_440.jpg",
+    "nature_277.jpg"
   ],
   "history": [
     {
@@ -2688,6 +2689,16 @@
       "duration": 39.0,
       "video_id": null,
       "date": "2026-12-07 17:34:14"
+    },
+    {
+      "surah": 50,
+      "surah_name": "ق",
+      "start_ayah": 31,
+      "end_ayah": 34,
+      "reciter": "ناصر القطامي",
+      "duration": 50.5,
+      "video_id": null,
+      "date": "2026-12-08 00:44:05"
     }
   ],
   "last_generated": null
