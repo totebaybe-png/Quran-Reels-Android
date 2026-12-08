@@ -1,6 +1,6 @@
 {
-  "total_generated": 252,
-  "last_reciter_idx": 0,
+  "total_generated": 253,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -210,7 +210,8 @@
     "nature_277.jpg",
     "nature_385.jpg",
     "nature_091.jpg",
-    "nature_147.jpg"
+    "nature_147.jpg",
+    "nature_280.jpg"
   ],
   "history": [
     {
@@ -2732,6 +2733,16 @@
       "duration": 62.4,
       "video_id": null,
       "date": "2026-12-08 17:13:59"
+    },
+    {
+      "surah": 93,
+      "surah_name": "الضحى",
+      "start_ayah": 3,
+      "end_ayah": 9,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 60.0,
+      "video_id": null,
+      "date": "2026-12-08 22:36:45"
     }
   ],
   "last_generated": null
