@@ -1,6 +1,6 @@
 {
-  "total_generated": 250,
-  "last_reciter_idx": 12,
+  "total_generated": 251,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -208,7 +208,8 @@
     "nature_242.jpg",
     "nature_440.jpg",
     "nature_277.jpg",
-    "nature_385.jpg"
+    "nature_385.jpg",
+    "nature_091.jpg"
   ],
   "history": [
     {
@@ -2710,6 +2711,16 @@
       "duration": 61.3,
       "video_id": null,
       "date": "2026-12-08 05:47:44"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 33,
+      "end_ayah": 42,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 50.8,
+      "video_id": null,
+      "date": "2026-12-08 11:04:30"
     }
   ],
   "last_generated": null
