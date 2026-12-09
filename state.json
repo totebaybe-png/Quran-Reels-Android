@@ -1,6 +1,6 @@
 {
-  "total_generated": 254,
-  "last_reciter_idx": 2,
+  "total_generated": 255,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -212,7 +212,8 @@
     "nature_091.jpg",
     "nature_147.jpg",
     "nature_280.jpg",
-    "nature_100.jpg"
+    "nature_100.jpg",
+    "nature_165.jpg"
   ],
   "history": [
     {
@@ -2754,6 +2755,16 @@
       "duration": 38.8,
       "video_id": null,
       "date": "2026-12-09 02:47:21"
+    },
+    {
+      "surah": 105,
+      "surah_name": "الفيل",
+      "start_ayah": 1,
+      "end_ayah": 4,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 55.6,
+      "video_id": null,
+      "date": "2026-12-09 11:46:48"
     }
   ],
   "last_generated": null
