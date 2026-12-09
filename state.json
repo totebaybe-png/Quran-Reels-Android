@@ -1,6 +1,6 @@
 {
-  "total_generated": 255,
-  "last_reciter_idx": 3,
+  "total_generated": 256,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -213,7 +213,8 @@
     "nature_147.jpg",
     "nature_280.jpg",
     "nature_100.jpg",
-    "nature_165.jpg"
+    "nature_165.jpg",
+    "nature_326.jpg"
   ],
   "history": [
     {
@@ -2765,6 +2766,16 @@
       "duration": 55.6,
       "video_id": null,
       "date": "2026-12-09 11:46:48"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 38,
+      "end_ayah": 42,
+      "reciter": "محمود خليل الحصري",
+      "duration": 39.5,
+      "video_id": null,
+      "date": "2026-12-09 19:27:25"
     }
   ],
   "last_generated": null
