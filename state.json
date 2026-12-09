@@ -1,6 +1,6 @@
 {
-  "total_generated": 253,
-  "last_reciter_idx": 1,
+  "total_generated": 254,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -211,7 +211,8 @@
     "nature_385.jpg",
     "nature_091.jpg",
     "nature_147.jpg",
-    "nature_280.jpg"
+    "nature_280.jpg",
+    "nature_100.jpg"
   ],
   "history": [
     {
@@ -2743,6 +2744,16 @@
       "duration": 60.0,
       "video_id": null,
       "date": "2026-12-08 22:36:45"
+    },
+    {
+      "surah": 62,
+      "surah_name": "الجمعة",
+      "start_ayah": 9,
+      "end_ayah": 10,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 38.8,
+      "video_id": null,
+      "date": "2026-12-09 02:47:21"
     }
   ],
   "last_generated": null
