@@ -1,6 +1,6 @@
 {
-  "total_generated": 258,
-  "last_reciter_idx": 6,
+  "total_generated": 259,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -216,7 +216,8 @@
     "nature_165.jpg",
     "nature_326.jpg",
     "nature_333.jpg",
-    "nature_471.jpg"
+    "nature_471.jpg",
+    "nature_315.jpg"
   ],
   "history": [
     {
@@ -2798,6 +2799,16 @@
       "duration": 27.1,
       "video_id": null,
       "date": "2026-12-10 06:59:28"
+    },
+    {
+      "surah": 103,
+      "surah_name": "العصر",
+      "start_ayah": 1,
+      "end_ayah": 3,
+      "reciter": "سعود الشريم",
+      "duration": 14.8,
+      "video_id": null,
+      "date": "2026-12-10 14:37:41"
     }
   ],
   "last_generated": null
