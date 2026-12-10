@@ -1,6 +1,6 @@
 {
-  "total_generated": 257,
-  "last_reciter_idx": 5,
+  "total_generated": 258,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -215,7 +215,8 @@
     "nature_100.jpg",
     "nature_165.jpg",
     "nature_326.jpg",
-    "nature_333.jpg"
+    "nature_333.jpg",
+    "nature_471.jpg"
   ],
   "history": [
     {
@@ -2787,6 +2788,16 @@
       "duration": 60.0,
       "video_id": null,
       "date": "2026-12-10 01:45:35"
+    },
+    {
+      "surah": 97,
+      "surah_name": "القدر",
+      "start_ayah": 3,
+      "end_ayah": 5,
+      "reciter": "ماهر المعيقلي",
+      "duration": 27.1,
+      "video_id": null,
+      "date": "2026-12-10 06:59:28"
     }
   ],
   "last_generated": null
