@@ -1,6 +1,6 @@
 {
-  "total_generated": 256,
-  "last_reciter_idx": 4,
+  "total_generated": 257,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -214,7 +214,8 @@
     "nature_280.jpg",
     "nature_100.jpg",
     "nature_165.jpg",
-    "nature_326.jpg"
+    "nature_326.jpg",
+    "nature_333.jpg"
   ],
   "history": [
     {
@@ -2776,6 +2777,16 @@
       "duration": 39.5,
       "video_id": null,
       "date": "2026-12-09 19:27:25"
+    },
+    {
+      "surah": 85,
+      "surah_name": "البروج",
+      "start_ayah": 12,
+      "end_ayah": 21,
+      "reciter": "مشاري العفاسي",
+      "duration": 60.0,
+      "video_id": null,
+      "date": "2026-12-10 01:45:35"
     }
   ],
   "last_generated": null
