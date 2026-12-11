@@ -1,6 +1,6 @@
 {
-  "total_generated": 263,
-  "last_reciter_idx": 11,
+  "total_generated": 264,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -221,7 +221,8 @@
     "nature_052.jpg",
     "nature_266.jpg",
     "nature_074.jpg",
-    "nature_099.jpg"
+    "nature_099.jpg",
+    "nature_448.jpg"
   ],
   "history": [
     {
@@ -2853,6 +2854,16 @@
       "duration": 58.2,
       "video_id": null,
       "date": "2026-12-11 15:27:21"
+    },
+    {
+      "surah": 113,
+      "surah_name": "الفلق",
+      "start_ayah": 2,
+      "end_ayah": 5,
+      "reciter": "أحمد العجمي",
+      "duration": 24.1,
+      "video_id": null,
+      "date": "2026-12-11 22:24:30"
     }
   ],
   "last_generated": null
