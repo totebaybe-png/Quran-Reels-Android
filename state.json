@@ -1,6 +1,6 @@
 {
-  "total_generated": 262,
-  "last_reciter_idx": 10,
+  "total_generated": 263,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -220,7 +220,8 @@
     "nature_315.jpg",
     "nature_052.jpg",
     "nature_266.jpg",
-    "nature_074.jpg"
+    "nature_074.jpg",
+    "nature_099.jpg"
   ],
   "history": [
     {
@@ -2842,6 +2843,16 @@
       "duration": 59.5,
       "video_id": null,
       "date": "2026-12-11 08:39:02"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 11,
+      "end_ayah": 18,
+      "reciter": "ناصر القطامي",
+      "duration": 58.2,
+      "video_id": null,
+      "date": "2026-12-11 15:27:21"
     }
   ],
   "last_generated": null
