@@ -1,6 +1,6 @@
 {
-  "total_generated": 260,
-  "last_reciter_idx": 8,
+  "total_generated": 261,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -218,7 +218,8 @@
     "nature_333.jpg",
     "nature_471.jpg",
     "nature_315.jpg",
-    "nature_052.jpg"
+    "nature_052.jpg",
+    "nature_266.jpg"
   ],
   "history": [
     {
@@ -2820,6 +2821,16 @@
       "duration": 59.8,
       "video_id": null,
       "date": "2026-12-10 21:38:13"
+    },
+    {
+      "surah": 90,
+      "surah_name": "البلد",
+      "start_ayah": 3,
+      "end_ayah": 16,
+      "reciter": "سعد الغامدي",
+      "duration": 54.1,
+      "video_id": null,
+      "date": "2026-12-11 04:41:31"
     }
   ],
   "last_generated": null
