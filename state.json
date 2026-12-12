@@ -1,6 +1,6 @@
 {
-  "total_generated": 267,
-  "last_reciter_idx": 1,
+  "total_generated": 268,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -225,7 +225,8 @@
     "nature_448.jpg",
     "nature_001.jpg",
     "nature_562.jpg",
-    "nature_250.jpg"
+    "nature_250.jpg",
+    "nature_507.jpg"
   ],
   "history": [
     {
@@ -2897,6 +2898,16 @@
       "duration": 212.0,
       "video_id": null,
       "date": "2026-12-12 15:14:11"
+    },
+    {
+      "surah": 69,
+      "surah_name": "الحاقة",
+      "start_ayah": 19,
+      "end_ayah": 25,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 60.0,
+      "video_id": null,
+      "date": "2026-12-12 21:05:35"
     }
   ],
   "last_generated": null
