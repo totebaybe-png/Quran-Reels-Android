@@ -1,6 +1,6 @@
 {
-  "total_generated": 266,
-  "last_reciter_idx": 0,
+  "total_generated": 267,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -224,7 +224,8 @@
     "nature_099.jpg",
     "nature_448.jpg",
     "nature_001.jpg",
-    "nature_562.jpg"
+    "nature_562.jpg",
+    "nature_250.jpg"
   ],
   "history": [
     {
@@ -2886,6 +2887,16 @@
       "duration": 52.9,
       "video_id": null,
       "date": "2026-12-12 08:54:18"
+    },
+    {
+      "surah": 22,
+      "surah_name": "الحج",
+      "start_ayah": 5,
+      "end_ayah": 5,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 212.0,
+      "video_id": null,
+      "date": "2026-12-12 15:14:11"
     }
   ],
   "last_generated": null
