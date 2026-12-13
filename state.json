@@ -1,6 +1,6 @@
 {
-  "total_generated": 271,
-  "last_reciter_idx": 5,
+  "total_generated": 272,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -229,7 +229,8 @@
     "nature_507.jpg",
     "nature_406.jpg",
     "nature_388.jpg",
-    "nature_229.jpg"
+    "nature_229.jpg",
+    "nature_115.jpg"
   ],
   "history": [
     {
@@ -2941,6 +2942,16 @@
       "duration": 42.8,
       "video_id": null,
       "date": "2026-12-13 13:41:01"
+    },
+    {
+      "surah": 7,
+      "surah_name": "الأعراف",
+      "start_ayah": 196,
+      "end_ayah": 201,
+      "reciter": "ماهر المعيقلي",
+      "duration": 59.9,
+      "video_id": null,
+      "date": "2026-12-13 20:22:48"
     }
   ],
   "last_generated": null
