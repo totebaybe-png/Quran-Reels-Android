@@ -1,6 +1,6 @@
 {
-  "total_generated": 269,
-  "last_reciter_idx": 3,
+  "total_generated": 270,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -227,7 +227,8 @@
     "nature_562.jpg",
     "nature_250.jpg",
     "nature_507.jpg",
-    "nature_406.jpg"
+    "nature_406.jpg",
+    "nature_388.jpg"
   ],
   "history": [
     {
@@ -2919,6 +2920,16 @@
       "duration": 46.7,
       "video_id": null,
       "date": "2026-12-13 03:13:02"
+    },
+    {
+      "surah": 60,
+      "surah_name": "الممتحنة",
+      "start_ayah": 11,
+      "end_ayah": 12,
+      "reciter": "محمود خليل الحصري",
+      "duration": 114.9,
+      "video_id": null,
+      "date": "2026-12-13 07:07:07"
     }
   ],
   "last_generated": null
