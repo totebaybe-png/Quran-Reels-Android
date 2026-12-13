@@ -1,6 +1,6 @@
 {
-  "total_generated": 268,
-  "last_reciter_idx": 2,
+  "total_generated": 269,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -226,7 +226,8 @@
     "nature_001.jpg",
     "nature_562.jpg",
     "nature_250.jpg",
-    "nature_507.jpg"
+    "nature_507.jpg",
+    "nature_406.jpg"
   ],
   "history": [
     {
@@ -2908,6 +2909,16 @@
       "duration": 60.0,
       "video_id": null,
       "date": "2026-12-12 21:05:35"
+    },
+    {
+      "surah": 74,
+      "surah_name": "المدثر",
+      "start_ayah": 52,
+      "end_ayah": 55,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 46.7,
+      "video_id": null,
+      "date": "2026-12-13 03:13:02"
     }
   ],
   "last_generated": null
