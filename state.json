@@ -1,6 +1,6 @@
 {
-  "total_generated": 274,
-  "last_reciter_idx": 8,
+  "total_generated": 275,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -232,7 +232,8 @@
     "nature_229.jpg",
     "nature_115.jpg",
     "nature_231.jpg",
-    "nature_269.jpg"
+    "nature_269.jpg",
+    "nature_345.jpg"
   ],
   "history": [
     {
@@ -2974,6 +2975,16 @@
       "duration": 52.0,
       "video_id": null,
       "date": "2026-12-14 07:09:03"
+    },
+    {
+      "surah": 51,
+      "surah_name": "الذاريات",
+      "start_ayah": 45,
+      "end_ayah": 51,
+      "reciter": "سعد الغامدي",
+      "duration": 60.5,
+      "video_id": null,
+      "date": "2026-12-14 14:34:32"
     }
   ],
   "last_generated": null
