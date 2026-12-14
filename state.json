@@ -1,6 +1,6 @@
 {
-  "total_generated": 273,
-  "last_reciter_idx": 7,
+  "total_generated": 274,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -231,7 +231,8 @@
     "nature_388.jpg",
     "nature_229.jpg",
     "nature_115.jpg",
-    "nature_231.jpg"
+    "nature_231.jpg",
+    "nature_269.jpg"
   ],
   "history": [
     {
@@ -2963,6 +2964,16 @@
       "duration": 39.5,
       "video_id": null,
       "date": "2026-12-14 02:41:37"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 6,
+      "end_ayah": 19,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 52.0,
+      "video_id": null,
+      "date": "2026-12-14 07:09:03"
     }
   ],
   "last_generated": null
