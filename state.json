@@ -1,6 +1,6 @@
 {
-  "total_generated": 275,
-  "last_reciter_idx": 9,
+  "total_generated": 276,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -233,7 +233,8 @@
     "nature_115.jpg",
     "nature_231.jpg",
     "nature_269.jpg",
-    "nature_345.jpg"
+    "nature_345.jpg",
+    "nature_317.jpg"
   ],
   "history": [
     {
@@ -2985,6 +2986,16 @@
       "duration": 60.5,
       "video_id": null,
       "date": "2026-12-14 14:34:32"
+    },
+    {
+      "surah": 76,
+      "surah_name": "الإنسان",
+      "start_ayah": 7,
+      "end_ayah": 12,
+      "reciter": "ياسر الدوسري",
+      "duration": 59.0,
+      "video_id": null,
+      "date": "2026-12-14 23:23:43"
     }
   ],
   "last_generated": null
