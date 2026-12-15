@@ -1,6 +1,6 @@
 {
-  "total_generated": 277,
-  "last_reciter_idx": 11,
+  "total_generated": 278,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -235,7 +235,8 @@
     "nature_269.jpg",
     "nature_345.jpg",
     "nature_317.jpg",
-    "nature_573.jpg"
+    "nature_573.jpg",
+    "nature_076.jpg"
   ],
   "history": [
     {
@@ -3007,6 +3008,16 @@
       "duration": 60.5,
       "video_id": null,
       "date": "2026-12-15 08:55:42"
+    },
+    {
+      "surah": 21,
+      "surah_name": "الأنبياء",
+      "start_ayah": 16,
+      "end_ayah": 20,
+      "reciter": "أحمد العجمي",
+      "duration": 60.7,
+      "video_id": null,
+      "date": "2026-12-15 13:25:30"
     }
   ],
   "last_generated": null
