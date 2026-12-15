@@ -1,6 +1,6 @@
 {
-  "total_generated": 276,
-  "last_reciter_idx": 10,
+  "total_generated": 277,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -234,7 +234,8 @@
     "nature_231.jpg",
     "nature_269.jpg",
     "nature_345.jpg",
-    "nature_317.jpg"
+    "nature_317.jpg",
+    "nature_573.jpg"
   ],
   "history": [
     {
@@ -2996,6 +2997,16 @@
       "duration": 59.0,
       "video_id": null,
       "date": "2026-12-14 23:23:43"
+    },
+    {
+      "surah": 54,
+      "surah_name": "القمر",
+      "start_ayah": 35,
+      "end_ayah": 43,
+      "reciter": "ناصر القطامي",
+      "duration": 60.5,
+      "video_id": null,
+      "date": "2026-12-15 08:55:42"
     }
   ],
   "last_generated": null
