@@ -1,6 +1,6 @@
 {
-  "total_generated": 279,
-  "last_reciter_idx": 13,
+  "total_generated": 280,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -237,7 +237,8 @@
     "nature_317.jpg",
     "nature_573.jpg",
     "nature_076.jpg",
-    "nature_110.jpg"
+    "nature_110.jpg",
+    "nature_210.jpg"
   ],
   "history": [
     {
@@ -3029,6 +3030,16 @@
       "duration": 42.4,
       "video_id": null,
       "date": "2026-12-15 19:46:07"
+    },
+    {
+      "surah": 45,
+      "surah_name": "الجاثية",
+      "start_ayah": 33,
+      "end_ayah": 35,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 58.4,
+      "video_id": null,
+      "date": "2026-12-16 01:35:32"
     }
   ],
   "last_generated": null
