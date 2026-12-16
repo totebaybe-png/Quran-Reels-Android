@@ -1,6 +1,6 @@
 {
-  "total_generated": 281,
-  "last_reciter_idx": 1,
+  "total_generated": 282,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -239,7 +239,8 @@
     "nature_076.jpg",
     "nature_110.jpg",
     "nature_210.jpg",
-    "nature_281.jpg"
+    "nature_281.jpg",
+    "nature_098.jpg"
   ],
   "history": [
     {
@@ -3051,6 +3052,16 @@
       "duration": 54.2,
       "video_id": null,
       "date": "2026-12-16 05:14:31"
+    },
+    {
+      "surah": 92,
+      "surah_name": "الليل",
+      "start_ayah": 7,
+      "end_ayah": 16,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 58.1,
+      "video_id": null,
+      "date": "2026-12-16 08:11:14"
     }
   ],
   "last_generated": null
