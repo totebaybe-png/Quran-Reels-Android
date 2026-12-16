@@ -1,6 +1,6 @@
 {
-  "total_generated": 282,
-  "last_reciter_idx": 2,
+  "total_generated": 283,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -240,7 +240,8 @@
     "nature_110.jpg",
     "nature_210.jpg",
     "nature_281.jpg",
-    "nature_098.jpg"
+    "nature_098.jpg",
+    "nature_234.jpg"
   ],
   "history": [
     {
@@ -3062,6 +3063,16 @@
       "duration": 58.1,
       "video_id": null,
       "date": "2026-12-16 08:11:14"
+    },
+    {
+      "surah": 91,
+      "surah_name": "الشمس",
+      "start_ayah": 8,
+      "end_ayah": 13,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 49.5,
+      "video_id": null,
+      "date": "2026-12-16 11:53:55"
     }
   ],
   "last_generated": null
