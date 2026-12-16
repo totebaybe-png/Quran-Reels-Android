@@ -1,6 +1,6 @@
 {
-  "total_generated": 283,
-  "last_reciter_idx": 3,
+  "total_generated": 284,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -241,7 +241,8 @@
     "nature_210.jpg",
     "nature_281.jpg",
     "nature_098.jpg",
-    "nature_234.jpg"
+    "nature_234.jpg",
+    "nature_563.jpg"
   ],
   "history": [
     {
@@ -3073,6 +3074,16 @@
       "duration": 49.5,
       "video_id": null,
       "date": "2026-12-16 11:53:55"
+    },
+    {
+      "surah": 106,
+      "surah_name": "قريش",
+      "start_ayah": 1,
+      "end_ayah": 4,
+      "reciter": "محمود خليل الحصري",
+      "duration": 37.3,
+      "video_id": null,
+      "date": "2026-12-16 16:20:51"
     }
   ],
   "last_generated": null
