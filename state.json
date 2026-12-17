@@ -1,6 +1,6 @@
 {
-  "total_generated": 288,
-  "last_reciter_idx": 8,
+  "total_generated": 289,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -246,7 +246,8 @@
     "nature_500.jpg",
     "nature_086.jpg",
     "nature_336.jpg",
-    "nature_296.jpg"
+    "nature_296.jpg",
+    "nature_249.jpg"
   ],
   "history": [
     {
@@ -3128,6 +3129,16 @@
       "duration": 16.0,
       "video_id": null,
       "date": "2026-12-17 11:55:12"
+    },
+    {
+      "surah": 40,
+      "surah_name": "غافر",
+      "start_ayah": 83,
+      "end_ayah": 85,
+      "reciter": "سعد الغامدي",
+      "duration": 51.2,
+      "video_id": null,
+      "date": "2026-12-17 17:22:33"
     }
   ],
   "last_generated": null
