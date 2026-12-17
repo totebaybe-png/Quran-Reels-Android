@@ -1,6 +1,6 @@
 {
-  "total_generated": 286,
-  "last_reciter_idx": 6,
+  "total_generated": 287,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -244,7 +244,8 @@
     "nature_234.jpg",
     "nature_563.jpg",
     "nature_500.jpg",
-    "nature_086.jpg"
+    "nature_086.jpg",
+    "nature_336.jpg"
   ],
   "history": [
     {
@@ -3106,6 +3107,16 @@
       "duration": 40.9,
       "video_id": null,
       "date": "2026-12-16 23:31:49"
+    },
+    {
+      "surah": 79,
+      "surah_name": "النازعات",
+      "start_ayah": 15,
+      "end_ayah": 31,
+      "reciter": "سعود الشريم",
+      "duration": 61.4,
+      "video_id": null,
+      "date": "2026-12-17 06:12:18"
     }
   ],
   "last_generated": null
