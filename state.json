@@ -1,6 +1,6 @@
 {
-  "total_generated": 287,
-  "last_reciter_idx": 7,
+  "total_generated": 288,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -245,7 +245,8 @@
     "nature_563.jpg",
     "nature_500.jpg",
     "nature_086.jpg",
-    "nature_336.jpg"
+    "nature_336.jpg",
+    "nature_296.jpg"
   ],
   "history": [
     {
@@ -3117,6 +3118,16 @@
       "duration": 61.4,
       "video_id": null,
       "date": "2026-12-17 06:12:18"
+    },
+    {
+      "surah": 112,
+      "surah_name": "الإخلاص",
+      "start_ayah": 2,
+      "end_ayah": 4,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 16.0,
+      "video_id": null,
+      "date": "2026-12-17 11:55:12"
     }
   ],
   "last_generated": null
