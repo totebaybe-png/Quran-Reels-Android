@@ -1,6 +1,6 @@
 {
-  "total_generated": 289,
-  "last_reciter_idx": 9,
+  "total_generated": 290,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -247,7 +247,8 @@
     "nature_086.jpg",
     "nature_336.jpg",
     "nature_296.jpg",
-    "nature_249.jpg"
+    "nature_249.jpg",
+    "nature_492.jpg"
   ],
   "history": [
     {
@@ -3139,6 +3140,16 @@
       "duration": 51.2,
       "video_id": null,
       "date": "2026-12-17 17:22:33"
+    },
+    {
+      "surah": 80,
+      "surah_name": "عبس",
+      "start_ayah": 1,
+      "end_ayah": 16,
+      "reciter": "ياسر الدوسري",
+      "duration": 58.6,
+      "video_id": null,
+      "date": "2026-12-17 21:24:58"
     }
   ],
   "last_generated": null
