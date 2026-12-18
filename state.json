@@ -1,6 +1,6 @@
 {
-  "total_generated": 291,
-  "last_reciter_idx": 11,
+  "total_generated": 292,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -249,7 +249,8 @@
     "nature_296.jpg",
     "nature_249.jpg",
     "nature_492.jpg",
-    "nature_438.jpg"
+    "nature_438.jpg",
+    "nature_096.jpg"
   ],
   "history": [
     {
@@ -3161,6 +3162,16 @@
       "duration": 53.9,
       "video_id": null,
       "date": "2026-12-18 05:41:24"
+    },
+    {
+      "surah": 104,
+      "surah_name": "الهمزة",
+      "start_ayah": 1,
+      "end_ayah": 9,
+      "reciter": "أحمد العجمي",
+      "duration": 40.4,
+      "video_id": null,
+      "date": "2026-12-18 11:39:13"
     }
   ],
   "last_generated": null
