@@ -1,6 +1,6 @@
 {
-  "total_generated": 293,
-  "last_reciter_idx": 13,
+  "total_generated": 294,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -251,7 +251,8 @@
     "nature_492.jpg",
     "nature_438.jpg",
     "nature_096.jpg",
-    "nature_483.jpg"
+    "nature_483.jpg",
+    "nature_454.jpg"
   ],
   "history": [
     {
@@ -3183,6 +3184,16 @@
       "duration": 54.2,
       "video_id": null,
       "date": "2026-12-18 16:56:46"
+    },
+    {
+      "surah": 100,
+      "surah_name": "العاديات",
+      "start_ayah": 6,
+      "end_ayah": 11,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 41.1,
+      "video_id": null,
+      "date": "2026-12-18 21:16:20"
     }
   ],
   "last_generated": null
