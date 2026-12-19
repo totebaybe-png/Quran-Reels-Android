@@ -1,6 +1,6 @@
 {
-  "total_generated": 294,
-  "last_reciter_idx": 0,
+  "total_generated": 295,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -252,7 +252,8 @@
     "nature_438.jpg",
     "nature_096.jpg",
     "nature_483.jpg",
-    "nature_454.jpg"
+    "nature_454.jpg",
+    "nature_146.jpg"
   ],
   "history": [
     {
@@ -3194,6 +3195,16 @@
       "duration": 41.1,
       "video_id": null,
       "date": "2026-12-18 21:16:20"
+    },
+    {
+      "surah": 73,
+      "surah_name": "المزمل",
+      "start_ayah": 3,
+      "end_ayah": 7,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 54.3,
+      "video_id": null,
+      "date": "2026-12-19 05:34:54"
     }
   ],
   "last_generated": null
