@@ -1,6 +1,6 @@
 {
-  "total_generated": 295,
-  "last_reciter_idx": 1,
+  "total_generated": 296,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -253,7 +253,8 @@
     "nature_096.jpg",
     "nature_483.jpg",
     "nature_454.jpg",
-    "nature_146.jpg"
+    "nature_146.jpg",
+    "nature_442.jpg"
   ],
   "history": [
     {
@@ -3205,6 +3206,16 @@
       "duration": 54.3,
       "video_id": null,
       "date": "2026-12-19 05:34:54"
+    },
+    {
+      "surah": 61,
+      "surah_name": "الصف",
+      "start_ayah": 6,
+      "end_ayah": 7,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 56.2,
+      "video_id": null,
+      "date": "2026-12-19 11:03:41"
     }
   ],
   "last_generated": null
