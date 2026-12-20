@@ -1,6 +1,6 @@
 {
-  "total_generated": 298,
-  "last_reciter_idx": 4,
+  "total_generated": 299,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -256,7 +256,8 @@
     "nature_146.jpg",
     "nature_442.jpg",
     "nature_197.jpg",
-    "nature_418.jpg"
+    "nature_418.jpg",
+    "nature_580.jpg"
   ],
   "history": [
     {
@@ -3238,6 +3239,16 @@
       "duration": 58.3,
       "video_id": null,
       "date": "2026-12-19 20:24:38"
+    },
+    {
+      "surah": 94,
+      "surah_name": "الشرح",
+      "start_ayah": 3,
+      "end_ayah": 8,
+      "reciter": "مشاري العفاسي",
+      "duration": 32.1,
+      "video_id": null,
+      "date": "2026-12-20 05:22:03"
     }
   ],
   "last_generated": null
