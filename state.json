@@ -1,6 +1,6 @@
 {
-  "total_generated": 299,
-  "last_reciter_idx": 5,
+  "total_generated": 300,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -257,7 +257,8 @@
     "nature_442.jpg",
     "nature_197.jpg",
     "nature_418.jpg",
-    "nature_580.jpg"
+    "nature_580.jpg",
+    "nature_523.jpg"
   ],
   "history": [
     {
@@ -3249,6 +3250,16 @@
       "duration": 32.1,
       "video_id": null,
       "date": "2026-12-20 05:22:03"
+    },
+    {
+      "surah": 103,
+      "surah_name": "العصر",
+      "start_ayah": 2,
+      "end_ayah": 3,
+      "reciter": "ماهر المعيقلي",
+      "duration": 20.9,
+      "video_id": null,
+      "date": "2026-12-20 11:07:08"
     }
   ],
   "last_generated": null
