@@ -1,6 +1,6 @@
 {
-  "total_generated": 304,
-  "last_reciter_idx": 10,
+  "total_generated": 305,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -262,7 +262,8 @@
     "nature_264.jpg",
     "nature_141.jpg",
     "nature_254.jpg",
-    "nature_030.jpg"
+    "nature_030.jpg",
+    "nature_402.jpg"
   ],
   "history": [
     {
@@ -3304,6 +3305,16 @@
       "duration": 27.4,
       "video_id": null,
       "date": "2026-12-21 13:31:05"
+    },
+    {
+      "surah": 49,
+      "surah_name": "الحجرات",
+      "start_ayah": 15,
+      "end_ayah": 17,
+      "reciter": "ناصر القطامي",
+      "duration": 58.1,
+      "video_id": null,
+      "date": "2026-12-21 20:33:40"
     }
   ],
   "last_generated": null
