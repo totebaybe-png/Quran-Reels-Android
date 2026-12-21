@@ -1,6 +1,6 @@
 {
-  "total_generated": 302,
-  "last_reciter_idx": 8,
+  "total_generated": 303,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -260,7 +260,8 @@
     "nature_580.jpg",
     "nature_523.jpg",
     "nature_264.jpg",
-    "nature_141.jpg"
+    "nature_141.jpg",
+    "nature_254.jpg"
   ],
   "history": [
     {
@@ -3282,6 +3283,16 @@
       "duration": 57.6,
       "video_id": null,
       "date": "2026-12-20 20:41:24"
+    },
+    {
+      "surah": 108,
+      "surah_name": "الكوثر",
+      "start_ayah": 2,
+      "end_ayah": 3,
+      "reciter": "سعد الغامدي",
+      "duration": 14.5,
+      "video_id": null,
+      "date": "2026-12-21 05:55:55"
     }
   ],
   "last_generated": null
