@@ -1,6 +1,6 @@
 {
-  "total_generated": 309,
-  "last_reciter_idx": 1,
+  "total_generated": 310,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -267,7 +267,8 @@
     "nature_581.jpg",
     "nature_150.jpg",
     "nature_297.jpg",
-    "nature_578.jpg"
+    "nature_578.jpg",
+    "nature_222.jpg"
   ],
   "history": [
     {
@@ -3359,6 +3360,16 @@
       "duration": 52.5,
       "video_id": null,
       "date": "2026-12-22 18:11:36"
+    },
+    {
+      "surah": 99,
+      "surah_name": "الزلزلة",
+      "start_ayah": 1,
+      "end_ayah": 8,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 55.1,
+      "video_id": null,
+      "date": "2026-12-22 22:15:59"
     }
   ],
   "last_generated": null
