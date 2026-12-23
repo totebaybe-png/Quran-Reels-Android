@@ -1,6 +1,6 @@
 {
-  "total_generated": 313,
-  "last_reciter_idx": 5,
+  "total_generated": 314,
+  "last_reciter_idx": 6,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -271,7 +271,8 @@
     "nature_222.jpg",
     "nature_065.jpg",
     "nature_129.jpg",
-    "nature_343.jpg"
+    "nature_343.jpg",
+    "nature_514.jpg"
   ],
   "history": [
     {
@@ -3403,6 +3404,16 @@
       "duration": 59.9,
       "video_id": null,
       "date": "2026-12-23 18:11:07"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 5,
+      "end_ayah": 15,
+      "reciter": "ماهر المعيقلي",
+      "duration": 58.9,
+      "video_id": null,
+      "date": "2026-12-23 22:06:10"
     }
   ],
   "last_generated": null
