@@ -1,6 +1,6 @@
 {
-  "total_generated": 316,
-  "last_reciter_idx": 8,
+  "total_generated": 317,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -274,7 +274,8 @@
     "nature_343.jpg",
     "nature_514.jpg",
     "nature_430.jpg",
-    "nature_338.jpg"
+    "nature_338.jpg",
+    "nature_256.jpg"
   ],
   "history": [
     {
@@ -3436,6 +3437,16 @@
       "duration": 61.2,
       "video_id": null,
       "date": "2026-12-24 12:50:18"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 5,
+      "end_ayah": 16,
+      "reciter": "سعد الغامدي",
+      "duration": 60.4,
+      "video_id": null,
+      "date": "2026-12-24 17:58:03"
     }
   ],
   "last_generated": null
