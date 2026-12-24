@@ -1,6 +1,6 @@
 {
-  "total_generated": 314,
-  "last_reciter_idx": 6,
+  "total_generated": 315,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -272,7 +272,8 @@
     "nature_065.jpg",
     "nature_129.jpg",
     "nature_343.jpg",
-    "nature_514.jpg"
+    "nature_514.jpg",
+    "nature_430.jpg"
   ],
   "history": [
     {
@@ -3414,6 +3415,16 @@
       "duration": 58.9,
       "video_id": null,
       "date": "2026-12-23 22:06:10"
+    },
+    {
+      "surah": 86,
+      "surah_name": "الطارق",
+      "start_ayah": 6,
+      "end_ayah": 17,
+      "reciter": "سعود الشريم",
+      "duration": 39.8,
+      "video_id": null,
+      "date": "2026-12-24 06:26:55"
     }
   ],
   "last_generated": null
