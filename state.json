@@ -1,6 +1,6 @@
 {
-  "total_generated": 315,
-  "last_reciter_idx": 7,
+  "total_generated": 316,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -273,7 +273,8 @@
     "nature_129.jpg",
     "nature_343.jpg",
     "nature_514.jpg",
-    "nature_430.jpg"
+    "nature_430.jpg",
+    "nature_338.jpg"
   ],
   "history": [
     {
@@ -3425,6 +3426,16 @@
       "duration": 39.8,
       "video_id": null,
       "date": "2026-12-24 06:26:55"
+    },
+    {
+      "surah": 89,
+      "surah_name": "الفجر",
+      "start_ayah": 19,
+      "end_ayah": 28,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 61.2,
+      "video_id": null,
+      "date": "2026-12-24 12:50:18"
     }
   ],
   "last_generated": null
