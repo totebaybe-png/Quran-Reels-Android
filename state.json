@@ -1,6 +1,6 @@
 {
-  "total_generated": 318,
-  "last_reciter_idx": 10,
+  "total_generated": 319,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -276,7 +276,8 @@
     "nature_430.jpg",
     "nature_338.jpg",
     "nature_256.jpg",
-    "nature_413.jpg"
+    "nature_413.jpg",
+    "nature_203.jpg"
   ],
   "history": [
     {
@@ -3458,6 +3459,16 @@
       "duration": 58.6,
       "video_id": null,
       "date": "2026-12-24 22:07:52"
+    },
+    {
+      "surah": 85,
+      "surah_name": "البروج",
+      "start_ayah": 10,
+      "end_ayah": 11,
+      "reciter": "ناصر القطامي",
+      "duration": 50.7,
+      "video_id": null,
+      "date": "2026-12-25 06:31:18"
     }
   ],
   "last_generated": null
