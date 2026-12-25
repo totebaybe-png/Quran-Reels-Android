@@ -1,6 +1,6 @@
 {
-  "total_generated": 321,
-  "last_reciter_idx": 13,
+  "total_generated": 322,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -279,7 +279,8 @@
     "nature_413.jpg",
     "nature_203.jpg",
     "nature_367.jpg",
-    "nature_097.jpg"
+    "nature_097.jpg",
+    "nature_512.jpg"
   ],
   "history": [
     {
@@ -3491,6 +3492,16 @@
       "duration": 42.0,
       "video_id": null,
       "date": "2026-12-25 17:57:32"
+    },
+    {
+      "surah": 69,
+      "surah_name": "الحاقة",
+      "start_ayah": 10,
+      "end_ayah": 16,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 59.3,
+      "video_id": null,
+      "date": "2026-12-25 22:06:08"
     }
   ],
   "last_generated": null
