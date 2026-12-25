@@ -1,6 +1,6 @@
 {
-  "total_generated": 320,
-  "last_reciter_idx": 12,
+  "total_generated": 321,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -278,7 +278,8 @@
     "nature_256.jpg",
     "nature_413.jpg",
     "nature_203.jpg",
-    "nature_367.jpg"
+    "nature_367.jpg",
+    "nature_097.jpg"
   ],
   "history": [
     {
@@ -3480,6 +3481,16 @@
       "duration": 46.4,
       "video_id": null,
       "date": "2026-12-25 12:39:49"
+    },
+    {
+      "surah": 92,
+      "surah_name": "الليل",
+      "start_ayah": 13,
+      "end_ayah": 21,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 42.0,
+      "video_id": null,
+      "date": "2026-12-25 17:57:32"
     }
   ],
   "last_generated": null
