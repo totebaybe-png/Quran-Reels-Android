@@ -1,6 +1,6 @@
 {
-  "total_generated": 324,
-  "last_reciter_idx": 2,
+  "total_generated": 325,
+  "last_reciter_idx": 3,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -282,7 +282,8 @@
     "nature_097.jpg",
     "nature_512.jpg",
     "nature_596.jpg",
-    "nature_223.jpg"
+    "nature_223.jpg",
+    "nature_441.jpg"
   ],
   "history": [
     {
@@ -3524,6 +3525,16 @@
       "duration": 36.8,
       "video_id": null,
       "date": "2026-12-26 11:58:33"
+    },
+    {
+      "surah": 10,
+      "surah_name": "يونس",
+      "start_ayah": 26,
+      "end_ayah": 26,
+      "reciter": "محمد صديق المنشاوي (مجود)",
+      "duration": 43.7,
+      "video_id": null,
+      "date": "2026-12-26 17:02:18"
     }
   ],
   "last_generated": null
