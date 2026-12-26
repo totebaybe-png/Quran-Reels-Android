@@ -1,6 +1,6 @@
 {
-  "total_generated": 323,
-  "last_reciter_idx": 1,
+  "total_generated": 324,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -281,7 +281,8 @@
     "nature_367.jpg",
     "nature_097.jpg",
     "nature_512.jpg",
-    "nature_596.jpg"
+    "nature_596.jpg",
+    "nature_223.jpg"
   ],
   "history": [
     {
@@ -3513,6 +3514,16 @@
       "duration": 44.0,
       "video_id": null,
       "date": "2026-12-26 06:19:14"
+    },
+    {
+      "surah": 1,
+      "surah_name": "الفاتحة",
+      "start_ayah": 2,
+      "end_ayah": 7,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 36.8,
+      "video_id": null,
+      "date": "2026-12-26 11:58:33"
     }
   ],
   "last_generated": null
