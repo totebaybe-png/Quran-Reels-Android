@@ -1,6 +1,6 @@
 {
-  "total_generated": 322,
-  "last_reciter_idx": 0,
+  "total_generated": 323,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -280,7 +280,8 @@
     "nature_203.jpg",
     "nature_367.jpg",
     "nature_097.jpg",
-    "nature_512.jpg"
+    "nature_512.jpg",
+    "nature_596.jpg"
   ],
   "history": [
     {
@@ -3502,6 +3503,16 @@
       "duration": 59.3,
       "video_id": null,
       "date": "2026-12-25 22:06:08"
+    },
+    {
+      "surah": 24,
+      "surah_name": "النور",
+      "start_ayah": 29,
+      "end_ayah": 29,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 44.0,
+      "video_id": null,
+      "date": "2026-12-26 06:19:14"
     }
   ],
   "last_generated": null
