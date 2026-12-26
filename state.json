@@ -1,6 +1,6 @@
 {
-  "total_generated": 325,
-  "last_reciter_idx": 3,
+  "total_generated": 326,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -283,7 +283,8 @@
     "nature_512.jpg",
     "nature_596.jpg",
     "nature_223.jpg",
-    "nature_441.jpg"
+    "nature_441.jpg",
+    "nature_374.jpg"
   ],
   "history": [
     {
@@ -3535,6 +3536,16 @@
       "duration": 43.7,
       "video_id": null,
       "date": "2026-12-26 17:02:18"
+    },
+    {
+      "surah": 31,
+      "surah_name": "لقمان",
+      "start_ayah": 28,
+      "end_ayah": 29,
+      "reciter": "محمود خليل الحصري",
+      "duration": 74.7,
+      "video_id": null,
+      "date": "2026-12-26 21:04:57"
     }
   ],
   "last_generated": null
