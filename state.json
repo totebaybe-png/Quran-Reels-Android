@@ -1,6 +1,6 @@
 {
-  "total_generated": 329,
-  "last_reciter_idx": 7,
+  "total_generated": 330,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -287,7 +287,8 @@
     "nature_374.jpg",
     "nature_275.jpg",
     "nature_302.jpg",
-    "nature_247.jpg"
+    "nature_247.jpg",
+    "nature_102.jpg"
   ],
   "history": [
     {
@@ -3579,6 +3580,16 @@
       "duration": 36.8,
       "video_id": null,
       "date": "2026-12-27 17:32:46"
+    },
+    {
+      "surah": 43,
+      "surah_name": "الزخرف",
+      "start_ayah": 36,
+      "end_ayah": 41,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 58.6,
+      "video_id": null,
+      "date": "2026-12-27 21:34:36"
     }
   ],
   "last_generated": null
