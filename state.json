@@ -1,6 +1,6 @@
 {
-  "total_generated": 326,
-  "last_reciter_idx": 4,
+  "total_generated": 327,
+  "last_reciter_idx": 5,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -284,7 +284,8 @@
     "nature_596.jpg",
     "nature_223.jpg",
     "nature_441.jpg",
-    "nature_374.jpg"
+    "nature_374.jpg",
+    "nature_275.jpg"
   ],
   "history": [
     {
@@ -3546,6 +3547,16 @@
       "duration": 74.7,
       "video_id": null,
       "date": "2026-12-26 21:04:57"
+    },
+    {
+      "surah": 107,
+      "surah_name": "الماعون",
+      "start_ayah": 5,
+      "end_ayah": 7,
+      "reciter": "مشاري العفاسي",
+      "duration": 40.3,
+      "video_id": null,
+      "date": "2026-12-27 06:03:58"
     }
   ],
   "last_generated": null
