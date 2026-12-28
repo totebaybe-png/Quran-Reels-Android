@@ -1,6 +1,6 @@
 {
-  "total_generated": 330,
-  "last_reciter_idx": 8,
+  "total_generated": 331,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -288,7 +288,8 @@
     "nature_275.jpg",
     "nature_302.jpg",
     "nature_247.jpg",
-    "nature_102.jpg"
+    "nature_102.jpg",
+    "nature_475.jpg"
   ],
   "history": [
     {
@@ -3590,6 +3591,16 @@
       "duration": 58.6,
       "video_id": null,
       "date": "2026-12-27 21:34:36"
+    },
+    {
+      "surah": 73,
+      "surah_name": "المزمل",
+      "start_ayah": 19,
+      "end_ayah": 20,
+      "reciter": "سعد الغامدي",
+      "duration": 99.6,
+      "video_id": null,
+      "date": "2026-12-28 07:06:08"
     }
   ],
   "last_generated": null
