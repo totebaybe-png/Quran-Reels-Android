@@ -1,6 +1,6 @@
 {
-  "total_generated": 336,
-  "last_reciter_idx": 0,
+  "total_generated": 337,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -294,7 +294,8 @@
     "nature_220.jpg",
     "nature_538.jpg",
     "nature_464.jpg",
-    "nature_453.jpg"
+    "nature_453.jpg",
+    "nature_212.jpg"
   ],
   "history": [
     {
@@ -3656,6 +3657,16 @@
       "duration": 28.4,
       "video_id": null,
       "date": "2026-12-29 13:58:30"
+    },
+    {
+      "surah": 25,
+      "surah_name": "الفرقان",
+      "start_ayah": 32,
+      "end_ayah": 33,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 61.3,
+      "video_id": null,
+      "date": "2026-12-29 19:05:31"
     }
   ],
   "last_generated": null
