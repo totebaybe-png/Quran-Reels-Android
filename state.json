@@ -1,6 +1,6 @@
 {
-  "total_generated": 334,
-  "last_reciter_idx": 12,
+  "total_generated": 335,
+  "last_reciter_idx": 13,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -292,7 +292,8 @@
     "nature_475.jpg",
     "nature_510.jpg",
     "nature_220.jpg",
-    "nature_538.jpg"
+    "nature_538.jpg",
+    "nature_464.jpg"
   ],
   "history": [
     {
@@ -3634,6 +3635,16 @@
       "duration": 42.0,
       "video_id": null,
       "date": "2026-12-29 01:13:30"
+    },
+    {
+      "surah": 5,
+      "surah_name": "المائدة",
+      "start_ayah": 46,
+      "end_ayah": 47,
+      "reciter": "أبو بكر الشاطري",
+      "duration": 53.4,
+      "video_id": null,
+      "date": "2026-12-29 07:27:44"
     }
   ],
   "last_generated": null
