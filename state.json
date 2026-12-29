@@ -1,6 +1,6 @@
 {
-  "total_generated": 335,
-  "last_reciter_idx": 13,
+  "total_generated": 336,
+  "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -293,7 +293,8 @@
     "nature_510.jpg",
     "nature_220.jpg",
     "nature_538.jpg",
-    "nature_464.jpg"
+    "nature_464.jpg",
+    "nature_453.jpg"
   ],
   "history": [
     {
@@ -3645,6 +3646,16 @@
       "duration": 53.4,
       "video_id": null,
       "date": "2026-12-29 07:27:44"
+    },
+    {
+      "surah": 105,
+      "surah_name": "الفيل",
+      "start_ayah": 3,
+      "end_ayah": 5,
+      "reciter": "عبدالباسط عبدالصمد (مرتل)",
+      "duration": 28.4,
+      "video_id": null,
+      "date": "2026-12-29 13:58:30"
     }
   ],
   "last_generated": null
