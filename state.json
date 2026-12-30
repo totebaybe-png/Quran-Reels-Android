@@ -1,6 +1,6 @@
 {
-  "total_generated": 339,
-  "last_reciter_idx": 3,
+  "total_generated": 340,
+  "last_reciter_idx": 4,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -297,7 +297,8 @@
     "nature_453.jpg",
     "nature_212.jpg",
     "nature_078.jpg",
-    "nature_332.jpg"
+    "nature_332.jpg",
+    "nature_445.jpg"
   ],
   "history": [
     {
@@ -3689,6 +3690,16 @@
       "duration": 55.4,
       "video_id": null,
       "date": "2026-12-30 06:53:24"
+    },
+    {
+      "surah": 26,
+      "surah_name": "الشعراء",
+      "start_ayah": 189,
+      "end_ayah": 193,
+      "reciter": "محمود خليل الحصري",
+      "duration": 56.4,
+      "video_id": null,
+      "date": "2026-12-30 13:15:42"
     }
   ],
   "last_generated": null
