@@ -1,6 +1,6 @@
 {
-  "total_generated": 343,
-  "last_reciter_idx": 7,
+  "total_generated": 344,
+  "last_reciter_idx": 8,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -301,7 +301,8 @@
     "nature_445.jpg",
     "nature_404.jpg",
     "nature_279.jpg",
-    "nature_158.jpg"
+    "nature_158.jpg",
+    "nature_020.jpg"
   ],
   "history": [
     {
@@ -3733,6 +3734,16 @@
       "duration": 53.7,
       "video_id": null,
       "date": "2026-12-31 06:53:38"
+    },
+    {
+      "surah": 87,
+      "surah_name": "الأعلى",
+      "start_ayah": 9,
+      "end_ayah": 19,
+      "reciter": "عبدالرحمن السديس",
+      "duration": 42.7,
+      "video_id": null,
+      "date": "2026-12-31 13:30:15"
     }
   ],
   "last_generated": null
