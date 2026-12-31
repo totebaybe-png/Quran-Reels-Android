@@ -1,6 +1,6 @@
 {
-  "total_generated": 345,
-  "last_reciter_idx": 9,
+  "total_generated": 346,
+  "last_reciter_idx": 10,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -303,7 +303,8 @@
     "nature_279.jpg",
     "nature_158.jpg",
     "nature_020.jpg",
-    "nature_133.jpg"
+    "nature_133.jpg",
+    "nature_593.jpg"
   ],
   "history": [
     {
@@ -3755,6 +3756,16 @@
       "duration": 39.6,
       "video_id": null,
       "date": "2026-12-31 18:58:39"
+    },
+    {
+      "surah": 85,
+      "surah_name": "البروج",
+      "start_ayah": 4,
+      "end_ayah": 10,
+      "reciter": "ياسر الدوسري",
+      "duration": 53.9,
+      "video_id": null,
+      "date": "2026-12-31 22:48:08"
     }
   ],
   "last_generated": null
