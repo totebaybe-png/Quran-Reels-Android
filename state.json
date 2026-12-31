@@ -1,6 +1,6 @@
 {
-  "total_generated": 344,
-  "last_reciter_idx": 8,
+  "total_generated": 345,
+  "last_reciter_idx": 9,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -302,7 +302,8 @@
     "nature_404.jpg",
     "nature_279.jpg",
     "nature_158.jpg",
-    "nature_020.jpg"
+    "nature_020.jpg",
+    "nature_133.jpg"
   ],
   "history": [
     {
@@ -3744,6 +3745,16 @@
       "duration": 42.7,
       "video_id": null,
       "date": "2026-12-31 13:30:15"
+    },
+    {
+      "surah": 86,
+      "surah_name": "الطارق",
+      "start_ayah": 11,
+      "end_ayah": 17,
+      "reciter": "سعد الغامدي",
+      "duration": 39.6,
+      "video_id": null,
+      "date": "2026-12-31 18:58:39"
     }
   ],
   "last_generated": null
