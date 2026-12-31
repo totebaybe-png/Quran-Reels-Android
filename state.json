@@ -1,6 +1,6 @@
 {
-  "total_generated": 342,
-  "last_reciter_idx": 6,
+  "total_generated": 343,
+  "last_reciter_idx": 7,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -300,7 +300,8 @@
     "nature_332.jpg",
     "nature_445.jpg",
     "nature_404.jpg",
-    "nature_279.jpg"
+    "nature_279.jpg",
+    "nature_158.jpg"
   ],
   "history": [
     {
@@ -3722,6 +3723,16 @@
       "duration": 23.9,
       "video_id": null,
       "date": "2026-12-30 22:50:57"
+    },
+    {
+      "surah": 2,
+      "surah_name": "البقرة",
+      "start_ayah": 111,
+      "end_ayah": 113,
+      "reciter": "سعود الشريم",
+      "duration": 53.7,
+      "video_id": null,
+      "date": "2026-12-31 06:53:38"
     }
   ],
   "last_generated": null
