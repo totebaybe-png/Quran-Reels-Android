@@ -1,6 +1,6 @@
 {
-  "total_generated": 346,
-  "last_reciter_idx": 10,
+  "total_generated": 347,
+  "last_reciter_idx": 11,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -304,7 +304,8 @@
     "nature_158.jpg",
     "nature_020.jpg",
     "nature_133.jpg",
-    "nature_593.jpg"
+    "nature_593.jpg",
+    "nature_411.jpg"
   ],
   "history": [
     {
@@ -3766,6 +3767,16 @@
       "duration": 53.9,
       "video_id": null,
       "date": "2026-12-31 22:48:08"
+    },
+    {
+      "surah": 100,
+      "surah_name": "العاديات",
+      "start_ayah": 1,
+      "end_ayah": 11,
+      "reciter": "ناصر القطامي",
+      "duration": 56.8,
+      "video_id": null,
+      "date": "2027-01-01 07:19:12"
     }
   ],
   "last_generated": null
