@@ -1,6 +1,6 @@
 {
-  "total_generated": 347,
-  "last_reciter_idx": 11,
+  "total_generated": 348,
+  "last_reciter_idx": 12,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -305,7 +305,8 @@
     "nature_020.jpg",
     "nature_133.jpg",
     "nature_593.jpg",
-    "nature_411.jpg"
+    "nature_411.jpg",
+    "nature_045.jpg"
   ],
   "history": [
     {
@@ -3777,6 +3778,16 @@
       "duration": 56.8,
       "video_id": null,
       "date": "2027-01-01 07:19:12"
+    },
+    {
+      "surah": 82,
+      "surah_name": "الانفطار",
+      "start_ayah": 14,
+      "end_ayah": 19,
+      "reciter": "أحمد العجمي",
+      "duration": 40.5,
+      "video_id": null,
+      "date": "2027-01-01 13:59:38"
     }
   ],
   "last_generated": null
