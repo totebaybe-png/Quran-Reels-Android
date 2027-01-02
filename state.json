@@ -1,6 +1,6 @@
 {
-  "total_generated": 351,
-  "last_reciter_idx": 1,
+  "total_generated": 352,
+  "last_reciter_idx": 2,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -309,7 +309,8 @@
     "nature_045.jpg",
     "nature_014.jpg",
     "nature_597.jpg",
-    "nature_344.jpg"
+    "nature_344.jpg",
+    "nature_527.jpg"
   ],
   "history": [
     {
@@ -3821,6 +3822,16 @@
       "duration": 47.8,
       "video_id": null,
       "date": "2027-01-02 06:49:29"
+    },
+    {
+      "surah": 96,
+      "surah_name": "العلق",
+      "start_ayah": 13,
+      "end_ayah": 19,
+      "reciter": "محمد صديق المنشاوي (مرتل)",
+      "duration": 43.2,
+      "video_id": null,
+      "date": "2027-01-02 12:40:54"
     }
   ],
   "last_generated": null
