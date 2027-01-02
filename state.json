@@ -1,6 +1,6 @@
 {
-  "total_generated": 350,
-  "last_reciter_idx": 0,
+  "total_generated": 351,
+  "last_reciter_idx": 1,
   "last_surah": 1,
   "last_ayah": 0,
   "uploads_today": 0,
@@ -308,7 +308,8 @@
     "nature_411.jpg",
     "nature_045.jpg",
     "nature_014.jpg",
-    "nature_597.jpg"
+    "nature_597.jpg",
+    "nature_344.jpg"
   ],
   "history": [
     {
@@ -3810,6 +3811,16 @@
       "duration": 31.6,
       "video_id": null,
       "date": "2027-01-01 22:51:25"
+    },
+    {
+      "surah": 83,
+      "surah_name": "المطففين",
+      "start_ayah": 35,
+      "end_ayah": 36,
+      "reciter": "عبدالباسط عبدالصمد (مجود)",
+      "duration": 47.8,
+      "video_id": null,
+      "date": "2027-01-02 06:49:29"
     }
   ],
   "last_generated": null
